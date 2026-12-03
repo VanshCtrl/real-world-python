@@ -14,6 +14,7 @@ An interactive, menu-driven command-line converter that runs in a continuous loo
 - KM to Miles
 - Inches to Feets
 - CMs to Feets
+ **New Conversions Comming In New Versions**
 
 **How to Run:**
 ```bash
